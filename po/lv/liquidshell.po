@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the liquidshell package.
 #
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: liquidshell\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 03:01+0000\n"
-"PO-Revision-Date: 2025-05-26 17:27+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.04.1\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -97,7 +98,7 @@ msgstr "„Bluetooth“"
 #: ClockWidget.cxx:163
 #, kde-format
 msgid "Select Timezones..."
-msgstr "Atlasiet laika joslas..."
+msgstr "Atlasīt laika joslas…"
 
 #: ClockWidget.cxx:169
 #, kde-format
@@ -107,7 +108,7 @@ msgstr "Atlasiet laika joslas"
 #: ClockWidget.cxx:187
 #, kde-format
 msgid "Configure Date & Time..."
-msgstr "Konfigurēt datumu un laiku..."
+msgstr "Konfigurēt datumu un laiku…"
 
 #: ClockWidget.cxx:194
 #, kde-format
@@ -132,18 +133,18 @@ msgstr "Teritorija"
 #: ConfigureDesktopDialog.cxx:37
 #, kde-format
 msgid "Get New Wallpapers..."
-msgstr "Iegūt jaunas tapetes..."
+msgstr "Iegūt jaunus fona attēlus…"
 
 #: ConfigureDesktopDialog.cxx:43
 #, kde-format
 msgid "Download Wallpapers"
-msgstr "Lejupielādēt tapetes"
+msgstr "Lejupielādēt fona attēlus"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, ConfigureDesktopDialog)
 #: ConfigureDesktopDialog.ui:15
 #, kde-format
 msgid "Configure Wallpaper"
-msgstr "Konfigurēt tapeti"
+msgstr "Konfigurēt fona attēlu"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: ConfigureDesktopDialog.ui:23
@@ -155,7 +156,7 @@ msgstr "Fona krāsa"
 #: ConfigureDesktopDialog.ui:33
 #, kde-format
 msgid "Wallpaper File"
-msgstr "Tapetes datne"
+msgstr "Fona attēla datne"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: ConfigureDesktopDialog.ui:67
@@ -198,15 +199,14 @@ msgid "A QtWidgets based basic desktop shell"
 msgstr "Vienkārša uz „QtWidgets“ balstīta darbvirsmas čaula"
 
 #: desktop.cxx:33
-#, fuzzy, kde-format
-#| msgid "Copyright 2017 - 2024 Martin Koller"
+#, kde-format
 msgid "Copyright 2017 - 2026 Martin Koller"
-msgstr "Autortiesības 2017—2024 Martin Koller"
+msgstr "Autortiesības 2017–2026 Martin Koller"
 
 #: DesktopApplet.cxx:34 Launcher.cxx:69
 #, kde-format
 msgid "Configure..."
-msgstr "Konfigurēt..."
+msgstr "Konfigurēt…"
 
 #: DesktopApplet.cxx:42
 #, kde-format
@@ -236,7 +236,7 @@ msgstr "Vai tiešām noņemt šo sīklietotni?"
 #: DesktopWidget.cxx:67
 #, kde-format
 msgid "Configure Wallpaper..."
-msgstr "Konfigurēt tapeti..."
+msgstr "Konfigurēt fona attēlu…"
 
 #: DesktopWidget.cxx:71
 #, kde-format
@@ -256,17 +256,17 @@ msgstr "Diska lietojums"
 #: DesktopWidget.cxx:81
 #, kde-format
 msgid "Picture Frame"
-msgstr "Attēlu rāmis"
+msgstr "Fotorāmis"
 
 #: DesktopWidget.cxx:84
 #, kde-format
 msgid "Configure Display..."
-msgstr "Konfigurēt displeju..."
+msgstr "Konfigurēt displeju…"
 
 #: DesktopWidget.cxx:88 StartMenu.cxx:102
 #, kde-format
 msgid "Run Command..."
-msgstr "Palaist komandu..."
+msgstr "Palaist komandu…"
 
 #: DesktopWidget.cxx:98
 #, kde-format
@@ -364,7 +364,7 @@ msgstr "%1 brīvi / %2"
 #: DiskUsageApplet.cxx:164
 #, kde-format
 msgid "Configure DiskUsage Applet"
-msgstr "Konfigurēt Disku lietojuma sīklietotni"
+msgstr "Konfigurēt diska lietojuma sīklietotni"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, WeatherAppletConfigureDialog)
 #. i18n: ectx: property (windowTitle), widget (QDialog, PictureFrameAppletConfigureDialog)
@@ -373,7 +373,7 @@ msgstr "Konfigurēt Disku lietojuma sīklietotni"
 #: WeatherAppletConfigureDialog.ui:14
 #, kde-format
 msgid "Dialog"
-msgstr "Lodziņš"
+msgstr "Dialoglodziņš"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: DiskUsageAppletConfigureDialog.ui:20 WeatherAppletConfigureDialog.ui:112
@@ -462,7 +462,7 @@ msgstr "Konfigurēt tīkla savienojumus"
 #: NetworkList.cxx:245
 #, kde-format
 msgid "Networking is enabled. Click to disable"
-msgstr "Savienojums ir ieslēgta. Spiediet, lai izslēgtu"
+msgstr "Savienojums ir ieslēgts. Spiediet, lai izslēgtu"
 
 #: NetworkList.cxx:247
 #, kde-format
@@ -495,7 +495,7 @@ msgstr[2] "%1 paziņojumu"
 #: Pager.cxx:61
 #, kde-format
 msgid "Configure Virtual Desktops..."
-msgstr "Konfigurēt virtuālās darbvirsmas..."
+msgstr "Konfigurēt virtuālās darbvirsmas…"
 
 #: Pager.cxx:68
 #, kde-format
@@ -505,7 +505,7 @@ msgstr "Konfigurēt virtuālās darbvirsmas"
 #: PictureFrameApplet.cxx:95
 #, kde-format
 msgid "Configure PictureFrame Applet"
-msgstr "Konfigurēt Attēlu rāmja sīklietotni"
+msgstr "Konfigurēt fotorāmja sīklietotni"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: PictureFrameAppletConfigureDialog.ui:37
@@ -522,7 +522,7 @@ msgstr "Ceļš"
 #: PkUpdateList.cxx:128
 #, kde-format
 msgid "Getting details ..."
-msgstr "Iegūst informāciju..."
+msgstr "Iegūst informāciju…"
 
 #: PkUpdateList.cxx:170
 #, kde-format
@@ -562,7 +562,7 @@ msgstr "Instalēt, tad izslēgt"
 #: PkUpdateList.cxx:224
 #, kde-format
 msgid "Refresh"
-msgstr "Pārlādēt"
+msgstr "Atsvaidzināt"
 
 #: PkUpdateList.cxx:431
 #, kde-format
@@ -590,7 +590,7 @@ msgstr "Pārstartēt sistēmu"
 #: PkUpdateList.cxx:582
 #, kde-format
 msgid "Session Restart Required"
-msgstr "Nepieciešamas sistēmas pārstartēšana"
+msgstr "Nepieciešama sesijas pārstartēšana"
 
 #: PkUpdateList.cxx:583
 #, kde-format
@@ -663,8 +663,8 @@ msgid ""
 "<html>Do you accept the following license agreement for package<br>"
 "%1<br>from vendor<br>%2 ?</html>"
 msgstr ""
-"<html>Vai piekrītat <br>%1“<br> pakotnes licencei no izplatītāja <br>%2?</"
-"html>"
+"<html>Vai piekrītat šim licences līgumam pakotnei<br>%1<br>no piegādātāja<br>"
+"%2?</html>"
 
 #: PkUpdates.cxx:53
 #, kde-format
@@ -674,12 +674,12 @@ msgstr "Nākamā pārbaude: %1"
 #: PkUpdates.cxx:79
 #, kde-format
 msgid "Checking for updates ..."
-msgstr "Pārbauda atjauninājumus..."
+msgstr "Pārbauda atjauninājumus…"
 
 #: PkUpdates.cxx:95 PkUpdates.cxx:149
 #, kde-format
 msgid "Checking for updates ... %1%"
-msgstr "Pārbauda atjauninājumus... %1 %"
+msgstr "Pārbauda atjauninājumus… %1 %"
 
 #: PkUpdates.cxx:171
 #, kde-format
@@ -707,9 +707,9 @@ msgstr[2] "Pieejams %1 <b>drošības</b> atjauninājumu"
 #, kde-format
 msgid "%1 <i>important</i> update available"
 msgid_plural "%1 <i>important</i> updates available"
-msgstr[0] "Pieejams %1 <b>svarīgs</b> atjauninājums"
-msgstr[1] "Pieejami %1 <b>svarīgi</b> atjauninājumi"
-msgstr[2] "Pieejams %1 <b>svarīgu</b> atjauninājumu"
+msgstr[0] "Pieejams %1 <i>svarīgs</i> atjauninājums"
+msgstr[1] "Pieejami %1 <i>svarīgi</i> atjauninājumi"
+msgstr[2] "Pieejams %1 <i>svarīgu</i> atjauninājumu"
 
 #: PkUpdates.cxx:219
 #, kde-format
@@ -772,7 +772,7 @@ msgstr "Pieejami programmatūras atjauninājumi"
 #: PkUpdates.cxx:310
 #, kde-format
 msgid "<li>%1 more ...</li>"
-msgstr "<li>vēl %1...</li>"
+msgstr "<li>vēl %1…</li>"
 
 #: QuickLaunch.cxx:158
 #, kde-format
@@ -787,7 +787,7 @@ msgstr "Pārslēgt lietotāju"
 #: StartMenu.cxx:170
 #, kde-format
 msgid "Configure Menu..."
-msgstr "Konfigurēt izvēlni..."
+msgstr "Konfigurēt izvēlni…"
 
 #: SysLoad.cxx:200
 #, kde-format
@@ -812,17 +812,17 @@ msgstr "Brīvā atmiņa: %1 MB (%2 GB)"
 #: SysLoad.cxx:216
 #, kde-format
 msgid "Swap Total: %1 MB (%2 GB)"
-msgstr "Maiņvieta kopā: %1 MB (%2 GB)"
+msgstr "Maiņatmiņa kopā: %1 MB (%2 GB)"
 
 #: SysLoad.cxx:218
 #, kde-format
 msgid "Swap Used: %1 MB (%2 GB) %3%"
-msgstr "Izmantotā maiņvieta: %1 MB (%2 GB) %3%"
+msgstr "Izmantotā maiņatmiņa: %1 MB (%2 GB) %3%"
 
 #: SysLoad.cxx:220
 #, kde-format
 msgid "Swap Free: %1 MB (%2 GB)"
-msgstr "Brīvā maiņvieta: %1 MB (%2 GB)"
+msgstr "Brīvā maiņatmiņa: %1 MB (%2 GB)"
 
 #: SysLoad.cxx:223
 #, kde-format
@@ -928,7 +928,7 @@ msgstr "Konfigurēt laikapstākļu sīklietotni"
 #: WeatherAppletConfigureDialog.cxx:75
 #, kde-format
 msgid "Downloading city list..."
-msgstr "Lejupielādēt pilsētu sarakstu..."
+msgstr "Lejupielādē pilsētu sarakstu…"
 
 #: WeatherAppletConfigureDialog.cxx:89
 #, kde-format
