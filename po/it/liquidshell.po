@@ -722,11 +722,11 @@ msgid_plural ""
 "%2 others"
 msgstr[0] ""
 "Ultimo controllo: %1\n"
-"Non è disponibile disponibile nessun aggiornamento importante\n"
+"Non è disponibile nessun aggiornamento importante\n"
 "%2 di altro tipo"
 msgstr[1] ""
 "Ultimo controllo: %1\n"
-"Non è disponibile disponibile nessun aggiornamento importante\n"
+"Non è disponibile nessun aggiornamento importante\n"
 "%2 di altro tipo"
 
 #: PkUpdates.cxx:240
